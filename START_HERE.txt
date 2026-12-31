@@ -1,0 +1,24 @@
+LAST RELAY   /   v0.14   /   MOBILE CLOSED BETA
+Mirenzo Studios  •  Godot 4.8  •  Landscape
+
+Tap to skip the studio splash. Choose Arcade or Endless and deploy.
+Start with 225 scrap. A floodlight and a sentry use the full budget.
+Tap a building, then tap clear ground to place it. Use two fingers to
+pan or pinch to zoom. Barricades stay selected while affordable.
+Tap a structure for available actions. Tap the trailer to repair it.
+
+Drag on the left to move. Drag on the right to aim and fire automatic
+weapons. Tap or release to fire a single shot with semi-automatic weapons.
+Tap a weapon, Reload or Dash in the bottom bar. Menu pauses the action.
+
+At dawn, perk cards show one rank. Open Perks to see your combined bonuses.
+Arcade awards one cash per kill, 100 extra cash per clear and one token
+the first time you clear each map. Continue into Endless to choose the
+last dawn perk. Only new kills earn additional cash after extraction.
+Runs using gameplay cheats or test-only maps do not earn rewards.
+
+The Android preset targets ARM devices. Use your own signing key for
+distribution. Keep relay_audio with the project. It contains the game's
+music and sound effects.
+
+Copy your relay_audio folder beside project.godot before opening Godot. Keep assets/audio/impact_grunt.wav in place.

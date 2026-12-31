@@ -1,0 +1,14 @@
+.godot/
+builds/
+*.apk
+*.aab
+*.exe
+*.pck
+*.keystore
+*.jks
+
+.godot/
+*.apk
+*.aab
+*.jks
+*.keystore
